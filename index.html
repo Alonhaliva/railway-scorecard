@@ -46,7 +46,7 @@ input[type=range]{width:100%;accent-color:var(--accent)}
 <header>
  <div class="tag"><b>Stripe</b> · Railway account plan · Health scorecard</div>
  <h1>How I would score Railway's health every month</h1>
- <p class="dek">Seven signals, each weighted for a usage-based business, add up to one urgency score. The score sets the colour, and the colour sets the motion. Move a slider or pick a scenario to see how the read changes.</p>
+ <p class="dek">Seven signals, each weighted for a usage-based business, add up to one urgency score. The score sets the color, and the color sets the motion. Move a slider or pick a scenario to see how the read changes.</p>
 </header>
 <section>
  <div class="legend"><span><i style="background:var(--red)"></i><b>Red</b> 60 and up, act this week</span><span><i style="background:var(--amber)"></i><b>Amber</b> 35 to 59, watch and fix</span><span><i style="background:var(--green)"></i><b>Green</b> under 35, expand</span></div>
@@ -104,7 +104,9 @@ function calc(){var tot=0,rows=[];
  var top=rows.slice().sort(function(a,b){return b.pts-a.pts})[0];
  var m={RED:'<b>Act this week.</b> Call the sponsor, open a save plan on the top driver, and review it weekly until it is Amber.',AMBER:'<b>Watch and fix.</b> Fix the top driver this month, and hold expansion until it improves.',GREEN:'<b>Expand.</b> Bring the next Stripe product and line up the executive review.'}[c[0]];
  document.getElementById('motion').innerHTML=m+(top.pts>1?'<br><br>Biggest driver: <b>'+top.s.name.toLowerCase()+'</b>.':'');
- document.getElementById('bars').innerHTML=rows.map(function(x){return '<div class="bar"><span>'+x.s.area+'</span><div class="t"><i style="width:'+(x.pts/x.s.w*100)+'%;background:'+col(x.r)+'"></i></div><span>'+Math.round(x.pts)+'</span></div>'}).join('');
+ var alloc=rows.map(function(x){return Math.floor(x.pts)}),left=sc-alloc.reduce(function(a,b){return a+b},0);
+ rows.map(function(x,i){return {i:i,f:x.pts-Math.floor(x.pts)}}).sort(function(a,b){return b.f-a.f}).slice(0,left).forEach(function(o){alloc[o.i]++});
+ document.getElementById('bars').innerHTML=rows.map(function(x,i){return '<div class="bar"><span>'+x.s.area+'</span><div class="t"><i style="width:'+(x.pts/x.s.w*100)+'%;background:'+col(x.r)+'"></i></div><span>'+alloc[i]+'</span></div>'}).join('');
 }
 build();
 [].forEach.call(document.querySelectorAll('#presets button'),function(b){b.onclick=function(){clearP();b.classList.add('on');load(b.dataset.p)}});
