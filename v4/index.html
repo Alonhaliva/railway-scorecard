@@ -41,9 +41,18 @@ h1{font-weight:750;font-size:30px;line-height:1.15;letter-spacing:-.02em}
 .sg{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--grid);font-size:13.5px}
 .sg i{width:9px;height:9px;border-radius:50%;flex:none}
 .sg .v{margin-left:auto;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
-details{margin:14px 0 0;background:#fff;border:1px solid var(--ring);border-radius:14px;padding:14px 18px}
-summary{cursor:pointer;font-weight:700;font-size:14.5px;color:var(--ink)}
-summary span{font-weight:400;color:var(--muted)}
+details{margin:14px 0 0;background:#fff;border:1px solid var(--ring);border-radius:16px;padding:0 22px;box-shadow:0 1px 3px rgba(11,11,11,.04);transition:border-color .12s,box-shadow .12s}
+details:hover{border-color:var(--s1);box-shadow:0 4px 14px rgba(40,36,120,.10)}
+details[open]{padding-bottom:12px}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:14px;padding:18px 0;font-weight:700;font-size:17px;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary .ic{width:34px;height:34px;border-radius:10px;background:var(--s1soft);color:var(--s1d);display:flex;align-items:center;justify-content:center;font-size:17px;flex:none}
+summary .tx small{display:block;font-weight:400;font-size:13.5px;color:var(--muted);margin-top:1px}
+summary .cv{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--s1)}
+summary .cv i{width:30px;height:30px;border-radius:50%;background:var(--s1);display:flex;align-items:center;justify-content:center;transition:transform .15s}
+summary .cv i::before{content:"";width:8px;height:8px;border-right:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(45deg);margin-top:-4px}
+details[open] summary .cv i{transform:rotate(180deg)}
+details[open] summary .cv b::before{content:"Close"}details:not([open]) summary .cv b::before{content:"Open"}
 .sl{padding:10px 0;border-bottom:1px solid var(--grid)}.sl:last-child{border-bottom:0}
 .sl .h{display:flex;font-size:13.5px}.sl .h b{font-weight:600}.sl .h .v{margin-left:auto;font-weight:700}
 .sl .why{font-size:12.5px;color:var(--muted);margin:1px 0 4px}
@@ -78,8 +87,8 @@ input[type=range]{width:100%;accent-color:var(--s1)}
 </div>
 <div class="scale"><span>Higher is healthier.</span><span><i style="background:var(--green)"></i>66+ Green: expand (needs healthy billing and a sponsor)</span><span><i style="background:var(--amber)"></i>41 to 65 Amber: watch and fix</span><span><i style="background:var(--red)"></i>40 or less Red: act this week</span></div>
 <div class="qs" id="qs"></div>
-<details><summary>Try it yourself <span>&middot; move the signals</span></summary><div id="sl"></div></details>
-<details><summary>How the score works</summary><div class="how">
+<details><summary><span class="ic">&#9881;</span><span class="tx">Try it yourself<small>Move the seven signals and watch the score change</small></span><span class="cv"><b></b><i></i></span></summary><div id="sl"></div></details>
+<details><summary><span class="ic">?</span><span class="tx">How the score works<small>Weights, colors and the expansion guard</small></span><span class="cv"><b></b><i></i></span></summary><div class="how">
  <p>Each signal can take points off a perfect 100. The weights show how much each one can cost: <b>invoices needing manual work 25</b>, usage growth 20, relationship 15, and 10 each for revenue under commitment, card payments approved, Stripe products in use and months to renewal.</p>
  <p><b>Why billing load leads:</b> Railway is moving upmarket with monthly commitments from $1,000 to $10,000. Every commitment deal adds credits and terms to a usage bill, and manual fixes show up before churn or a bad close does.</p>
  <p><b>Expansion guard:</b> a score of 66+ only turns Green if invoices needing manual work are not at risk and there is an executive sponsor. Otherwise it stays Amber, and the advice is to hold expansion.</p>
