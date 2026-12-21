@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Railway Account Plan</title>
+<style>
+@page{size:1280px 720px;margin:0}
+:root{--paper:#F3F1EA;--ink:#23221F;--ink2:#55524A;--mut:#8D8A80;--line:#DAD6C9;--acc:#B0492B;--red:#B0492B;--amb:#C08A3E;--grn:#5E7A57;--grns:#E3E8DD;--card:#EAE6DA;--pur:#635BFF;--serif:Georgia,"Iowan Old Style",serif;--sans:-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper)}
+.s{width:1280px;height:720px;position:relative;overflow:hidden;page-break-after:always;background:var(--paper)}
+.s:last-child{page-break-after:auto}
+.hd{position:absolute;left:84px;right:84px;top:34px;display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);font-weight:700}
+.hd .co{display:flex;align-items:center;gap:10px}.hd img{width:28px;height:28px;border-radius:7px}.hd .st{color:var(--pur)}
+.lab{position:absolute;left:84px;top:102px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1{position:absolute;left:84px;top:126px;width:1110px;font-family:var(--serif);font-weight:700;font-size:44px;line-height:1.13;letter-spacing:-.01em}
+.rule{position:absolute;left:84px;right:84px;top:238px;border-top:1px solid var(--line)}
+.k{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:700;margin-bottom:12px}
+.ft{position:absolute;left:84px;right:84px;bottom:24px;font-size:12px;color:var(--mut);display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:10px}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;flex:none}
+/* s1 */
+.l1{position:absolute;left:84px;top:262px;width:470px}
+.ld{margin-bottom:11px}.ld .n{display:flex;justify-content:space-between;font-size:16.5px;font-weight:700;margin-bottom:5px}.ld .n span{color:var(--ink2);font-weight:400;font-size:15px}
+.tr{height:11px;background:#E2DED2;border-radius:6px;overflow:hidden}.tr i{display:block;height:100%;background:var(--acc);border-radius:6px}
+.p1{font-size:15.5px;color:var(--ink2);line-height:1.5;margin-top:14px}.p1 b{color:var(--ink)}
+.r1{position:absolute;left:620px;right:84px;top:262px}
+.sch{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.big{font-family:var(--serif);font-size:46px;font-weight:700;line-height:1}.big small{font-size:17px;color:var(--mut);font-weight:400}
+.badge{background:var(--amb);color:#fff;font-size:12px;font-weight:800;letter-spacing:.12em;padding:4px 12px;border-radius:99px}
+.sch .t{font-size:14px;color:var(--ink2);line-height:1.35}
+.sr{display:grid;grid-template-columns:16px 1fr auto;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.sr b{font-weight:700}.sr .v{font-family:ui-monospace,Menlo,monospace;font-size:13.5px;color:var(--ink2)}
+.sr .lead{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--acc);margin-left:6px}
+.verdict{margin-top:10px;background:var(--grns);padding:10px 14px;font-size:14.5px;color:#3E5A3A;font-weight:700}
+/* s2 */
+.tb{position:absolute;left:84px;right:84px;top:200px}
+.th,.row{display:grid;grid-template-columns:1.05fr 1.35fr 1fr;gap:34px}
+.th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);font-weight:700;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.row{padding:9px 0;border-bottom:1px solid var(--line);align-items:start}
+.row b{display:block;font-family:var(--serif);font-size:18px;font-weight:700;line-height:1.2}
+.row span{font-size:13.5px;color:var(--ink2);line-height:1.4;display:block;margin-top:3px}
+.row .tg{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--pur);display:block;margin:0 0 2px}
+.row .m{color:var(--grn);font-weight:700;font-size:15px;line-height:1.35}
+.note2{position:absolute;left:84px;right:84px;top:618px;padding:8px 16px;background:var(--grns);padding:10px 16px;font-size:14px;color:var(--ink);line-height:1.45}
+/* s3 */
+.line{position:absolute;left:84px;right:84px;top:272px;height:1.5px;background:var(--line)}
+.tl{position:absolute;left:84px;right:84px;top:262px;display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.nd{position:relative;padding-top:28px}
+.nd:before{content:"";position:absolute;left:0;top:2px;width:17px;height:17px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px var(--paper)}
+.nd .w{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:800}
+.nd h3{font-family:var(--serif);font-size:22px;margin:4px 0 6px}
+.nd p{font-size:14.5px;line-height:1.42;color:var(--ink2)}
+.vis{position:absolute;left:84px;right:84px;top:480px;background:var(--ink);color:#fff;padding:14px 20px;font-size:16px;line-height:1.45}
+.vis b{color:#F1C9A8}
+.bt{position:absolute;left:84px;right:84px;top:566px;display:grid;grid-template-columns:1.3fr 1fr;gap:44px}
+.bt p{font-size:14px;line-height:1.45;color:var(--ink2)}.bt p b{color:var(--ink)}
+.bt .k{margin-bottom:5px}
+</style></head><body>
+
+<!-- 1 -->
+<div class="s">
+ <div class="hd"><div class="co"><img src="assets/apple-touch-icon.png">Railway &times; <span class="st">Stripe</span></div><div>Account plan / 01</div></div>
+ <div class="lab">01 &middot; Account health</div>
+ <h1>Healthy and growing. The risk is trust in the bill.</h1>
+ <div class="rule"></div>
+ <div class="l1">
+  <div class="k">How Railway sells (<a href="https://railway.com/pricing" style="color:inherit;text-decoration:underline">railway.com/pricing</a>)</div>
+  <div class="ld"><div class="n">Free <span>$0, $5 of usage credits a month</span></div><div class="tr"><i style="width:7%"></i></div></div>
+  <div class="ld"><div class="n">Hobby <span>$5 minimum usage, credits included</span></div><div class="tr"><i style="width:24%"></i></div></div>
+  <div class="ld"><div class="n">Pro <span>$20 minimum usage, unlimited seats</span></div><div class="tr"><i style="width:52%"></i></div></div>
+  <div class="ld"><div class="n">Enterprise <span>custom, compliance and support</span></div><div class="tr"><i style="width:100%"></i></div></div>
+  <p class="p1">Then billed <b>by the second</b> for CPU, memory and volumes, plus egress at <b>$0.05 per GB</b>. For Railway, the bill is part of the product.</p>
+ </div>
+ <div class="r1">
+  <div class="k">Health scorecard, scored monthly (assumed)</div>
+  <div class="sch"><div class="big">45<small> / 100</small></div><span class="badge">AMBER</span><div class="t">Seven weighted signals.<br>The score sets the color, the color sets the motion.</div></div>
+  <div class="sr"><i class="dot" style="background:var(--red)"></i><span><b>Billing disputes and tickets</b><span class="lead">LEAD SIGNAL</span></span><span class="v">+30% MoM</span></div>
+  <div class="sr"><i class="dot" style="background:var(--grn)"></i><b>Usage volume growth</b><span class="v">+25% QoQ</span></div>
+  <div class="sr"><i class="dot" style="background:var(--grn)"></i><b>Authorization rate</b><span class="v">95%</span></div>
+  <div class="sr"><i class="dot" style="background:var(--amb)"></i><b>Failed payments recovered</b><span class="v">35%</span></div>
+  <div class="sr"><i class="dot" style="background:var(--red)"></i><b>Stripe products in use</b><span class="v">2</span></div>
+  <div class="sr"><i class="dot" style="background:var(--red)"></i><b>Relationship</b><span class="v">2 contacts, no sponsor</span></div>
+  <div class="sr"><i class="dot" style="background:var(--amb)"></i><b>Months to renewal</b><span class="v">9</span></div>
+  <div class="verdict">CSM read: growth is strong. Fix trust in the bill first, then expand.</div>
+  <div style="margin-top:8px;font-size:13.5px;color:var(--ink2)">Try the live scorecard: <a href="https://alonhaliva.github.io/railway-scorecard/v1/" style="color:var(--acc);font-weight:700;text-decoration:none">alonhaliva.github.io/railway-scorecard/v1</a></div>
+ </div>
+ <div class="ft"><span>Public sources: <a href="https://railway.com/pricing" style="color:inherit;text-decoration:underline">railway.com/pricing</a> and <a href="https://railway.com/legal/terms" style="color:inherit;text-decoration:underline">Railway's terms</a>, which name Stripe as its payment processor. Scorecard values are illustrative.</span><span>Alon Haliva</span></div>
+</div>
+
+<!-- 2 -->
+<div class="s">
+ <div class="hd"><div class="co"><img src="assets/apple-touch-icon.png">Railway &times; <span class="st">Stripe</span></div><div>Account plan / 02</div></div>
+ <div class="lab">02 &middot; User goals/priorities &nbsp;/&nbsp; 03 &middot; Product market fit</div>
+ <h1>Lead with a bill customers trust. Then grow.</h1>
+ <div class="tb">
+  <div class="th"><div>User goal</div><div>Stripe product fit</div><div>Proof point / proposed</div></div>
+  <div class="row"><div><b>Make usage billing trustworthy</b><span>Per-second bills, and new sandboxes, agents and Express to price.</span></div><div><span class="tg">Lead with</span><b>Metronome usage-based billing</b><span>Real-time metering, spend alerts and rate cards that reprice new products fast.</span></div><div class="m">Billing disputes down 30% vs baseline.</div></div>
+  <div class="row"><div><b>Protect the self-serve base</b><span>Hobby and Pro are self-serve plans, paid by card.</span></div><div><span class="tg">Suggest</span><b>Smart Retries and Authorization Boost</b><span>Recover failed renewals and approve more good payments.</span></div><div class="m">Recovery from 35% to 50%. Authorization rate up.</div></div>
+  <div class="row"><div><b>Sell globally, compliantly</b><span>Pro runs in concurrent global regions.</span></div><div><span class="tg">Suggest</span><b>Stripe Tax</b><span>Calculate and collect tax as international volume grows.</span></div><div class="m">Top 3 markets live with no manual tax work.</div></div>
+  <div class="row"><div><b>Give Finance a clean close</b><span>Credits, usage and seats on one bill.</span></div><div><span class="tg">Suggest</span><b>Revenue Recognition and Sigma</b><span>Auditable revenue by workspace and product.</span></div><div class="m">Month-end close on time, no manual true-ups.</div></div>
+ </div>
+ <div class="note2"><b>Today:</b> Stripe processes Railway's payments (<a href="https://railway.com/legal/terms" style="color:inherit;text-decoration:underline">Railway's terms</a>). Billing for plans is assumed. <b>Not yet:</b> Connect and Issuing, with no marketplace or payout need in evidence.</div>
+ <div class="ft"><span>Stripe products: Metronome, Billing, Tax, Revenue Recognition, Sigma, Authorization Boost. Targets are proposed.</span><span>Alon Haliva</span></div>
+</div>
+
+<!-- 3 -->
+<div class="s">
+ <div class="hd"><div class="co"><img src="assets/apple-touch-icon.png">Railway &times; <span class="st">Stripe</span></div><div>Account plan / 03</div></div>
+ <div class="lab">04 &middot; 6 month action item</div>
+ <h1>A first win by month 3, a sponsor by month 4, expansion by month 6.</h1>
+ <div class="rule"></div>
+ <div class="line"></div>
+ <div class="tl">
+  <div class="nd"><div class="w">Month 1</div><h3>Validate</h3><p>Agree the scorecard with Finance and Platform. Baseline disputes, recovery and the top 20 workspaces.</p></div>
+  <div class="nd"><div class="w">Months 2 to 3</div><h3>Prove value</h3><p>Pilot Metronome spend alerts on one usage product. Turn on Smart Retries.</p></div>
+  <div class="nd"><div class="w">Month 4</div><h3>Sponsor review</h3><p>Show fewer disputes and recovered revenue in dollars. Name an executive sponsor.</p></div>
+  <div class="nd"><div class="w">Months 5 to 6</div><h3>Expand and renew</h3><p>Tax in the top 3 markets, Revenue Recognition for Finance, renewal tied to usage growth.</p></div>
+ </div>
+ <div class="vis"><b>How I run it:</b> evaluate monthly with the scorecard, nurture trust in the bill, then support growth. <b>Where this goes:</b> Railway becomes Stripe's reference customer for usage-based billing, and the scorecard becomes a playbook I can run across every usage-based account in my book.</div>
+ <div class="bt">
+  <div><div class="k">Who I would present to</div><p><b>VP Finance or Head of Revenue Operations</b> for trust in the bill, <b>VP Platform Engineering</b> for metering, and <b>Head of Product or Growth</b> for pricing new products.</p></div>
+  <div><div class="k">Done at month 6</div><p>Scorecard <b>Green</b>, disputes down 30%, <b>4+ Stripe products</b>, renewal and expansion signed.</p></div>
+ </div>
+ <div class="ft"><span>Risk I would watch: bill shock erodes trust faster than growth builds it. Transparency first, expansion second.</span><span>Alon Haliva</span></div>
+</div>
+</body></html>
